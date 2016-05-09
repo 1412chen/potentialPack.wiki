@@ -1,10 +1,12 @@
-The pair (bond) potential is defined as:<br>
+The pair potential is defined as:<br>
 ![](http://mathurl.com/zrxeqbt.png)<br>
 where the <i>r</i><sub>ij</sub> is the distance between atom i and atom j.<br>
 ![](http://mathurl.com/hy2jzdn.png)<br>
 ![](http://mathurl.com/zpaee66.png)<br>
 ![](http://mathurl.com/hrneoos.png)<br>
 ![](http://mathurl.com/zqpwvbe.png)<br>
+![](http://mathurl.com/ztpp3af.png)<br>
+![](http://mathurl.com/hjgvoa8.png)<br>
 
 ### Harmonic bond potential
 Harmonic bond potential is defined as:<br>
