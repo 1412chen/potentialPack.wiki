@@ -21,7 +21,7 @@ finally,<br>
 ![](http://mathurl.com/gvlnded.png)<br>
 ![](http://mathurl.com/hq7smo7.png)<p>
 
-The hessian matrixes are:<br>
+The hessian matrices are:<br>
 ![](http://mathurl.com/jetsrlp.png)<br>
 ![](http://mathurl.com/hdf6ttm.png)<br>
 ![](http://mathurl.com/ht9hu2r.png)<br>
