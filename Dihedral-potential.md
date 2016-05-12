@@ -17,15 +17,18 @@ The force acting on i, j, k and l are:<br>
 ![](http://mathurl.com/hs8rnry.png)<br>
 ![](http://mathurl.com/jhyrk96.png)<br>
 ![](http://mathurl.com/jhd3kwr.png)<br>
-![](http://mathurl.com/jj8l8db.png)<br>
+![](http://mathurl.com/jga7474.png)<br>
 ![](http://mathurl.com/jubzf5y.png)<br>
 where<br>
 ![](http://mathurl.com/gpflwk2.png)<br>
 ![](http://mathurl.com/zs5g49j.png)<br>
 ![](http://mathurl.com/hsau96v.png)<br>
 ![](http://mathurl.com/hlht8zl.png)<br>
+![](http://mathurl.com/z77yu4x.png)<br>
+![](http://mathurl.com/zqwjdbc.png)<br>
 ![](http://mathurl.com/gtcbrkg.png)<br>
 ![](http://mathurl.com/ztpxgbw.png)<br>
+![](http://mathurl.com/zjt9l8r.png)<br>
 ![](http://mathurl.com/zb8jk9e.png)<p>
 
 The hessian matrices are:<br>
