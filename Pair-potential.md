@@ -19,8 +19,8 @@ finally,<br>
 
 The hessian matrix between atom i and atom j is:<br>
 ![](http://mathurl.com/zqpwvbe.png)<br>
-The second term on the r.h.s,<br>
-![](http://mathurl.com/jcxwhsn.png)<br>
+where<br>
+![](http://mathurl.com/gt736br.png)<br>
 finally,<br>
 ![](http://mathurl.com/hjgvoa8.png)<p>
 
