@@ -1,0 +1,34 @@
+* [Harmonic dihedral potential](#harmonic-dihedral-potential)
+
+## Dihedral potential
+The dihedral potential is defined as:<br>
+![](http://mathurl.com/j2r2b9t.png)<br>
+where<br>
+![](http://mathurl.com/hy2jzdn.png)<br>
+![](http://mathurl.com/jecajwp.png)<br>
+![](http://mathurl.com/h35owrn.png)<br>
+![](http://mathurl.com/gn7dbwt.png)<br>
+![](http://mathurl.com/hrnr74q.png)<br>
+![](http://mathurl.com/zftkzyu.png)<br>
+![](http://mathurl.com/jo9mr6o.png)<br>
+![](http://mathurl.com/j4dwumb.png)<br>
+
+The force acting on i, j, k and l are:<br>
+![](http://mathurl.com/hs8rnry.png)<br>
+![](http://mathurl.com/jhyrk96.png)<br>
+![](http://mathurl.com/jhd3kwr.png)<br>
+![](http://mathurl.com/jj8l8db.png)<br>
+![](http://mathurl.com/jubzf5y.png)<br>
+where
+<p>
+
+The hessian matrices are:<br>
+
+## Implemented dihedral potential
+### Harmonic dihedral potential
+The harmonic dihedral potential is defined as:<br>
+![](http://mathurl.com/j8a7797.png)<br>
+The first derivative of harmonic dihedral potential is:<br>
+![](http://mathurl.com/hceh5mc.png)<br>
+The second derivative of harmonic dihedral potential is:<br>
+![](http://mathurl.com/zra3w9x.png)<p>
