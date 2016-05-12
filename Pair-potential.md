@@ -1,13 +1,30 @@
+* [Harmonic bond potential](#harmonic-bond-potential)
+* [Lennard-Jones potential](#lennard-jones-potential)
+* [Buckingham potential](#buckingham-potential)
+* [Morse potential](#morse-potential)
+
+## Pair potential
 The pair potential is defined as:<br>
 ![](http://mathurl.com/zrxeqbt.png)<br>
 where the <i>r</i><sub>ij</sub> is the distance between atom i and atom j.<br>
-![](http://mathurl.com/hy2jzdn.png)<br>
+![](http://mathurl.com/hy2jzdn.png)<p>
+
+The force acting on atom i and j are:<br>
 ![](http://mathurl.com/zpaee66.png)<br>
 ![](http://mathurl.com/hrneoos.png)<br>
-![](http://mathurl.com/zqpwvbe.png)<br>
-![](http://mathurl.com/ztpp3af.png)<br>
-![](http://mathurl.com/hjgvoa8.png)<br>
+in the above relation,<br>
+![](http://mathurl.com/gpflwk2.png)<br>
+finally,<br>
+![](http://mathurl.com/ztpp3af.png)<p>
 
+The hessian matrix between atom i and atom j is:<br>
+![](http://mathurl.com/zqpwvbe.png)<br>
+The second term on the r.h.s,<br>
+![](http://mathurl.com/jcxwhsn.png)<br>
+finally,<br>
+![](http://mathurl.com/hjgvoa8.png)<p>
+
+## Implement pair potentials
 ### Harmonic bond potential
 Harmonic bond potential is defined as:<br>
 ![](http://mathurl.com/jxq9tdt.png)<br>
