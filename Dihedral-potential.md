@@ -24,6 +24,7 @@ where<br>
 ![](http://mathurl.com/zs5g49j.png)<br>
 ![](http://mathurl.com/hsau96v.png)<br>
 ![](http://mathurl.com/hlht8zl.png)<br>
+![](http://mathurl.com/hkzca3j.png)<br>
 ![](http://mathurl.com/z77yu4x.png)<br>
 ![](http://mathurl.com/zqwjdbc.png)<br>
 ![](http://mathurl.com/gtcbrkg.png)<br>
@@ -37,6 +38,10 @@ The hessian matrices are:<br>
 ![]()<br>
 where<br>
 ![](http://mathurl.com/jl6rky5.png)<br>
+![]()<br>
+![](http://mathurl.com/j6ysy48.png)<br>
+![]()<br>
+![](http://mathurl.com/jxla6te.png)<br>
 ![]()<p>
 
 ## Implemented dihedral potential
