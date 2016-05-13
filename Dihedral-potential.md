@@ -28,10 +28,16 @@ where<br>
 ![](http://mathurl.com/zqwjdbc.png)<br>
 ![](http://mathurl.com/gtcbrkg.png)<br>
 ![](http://mathurl.com/ztpxgbw.png)<br>
+![](http://mathurl.com/z7w5vgm.png)<br>
 ![](http://mathurl.com/zjt9l8r.png)<br>
 ![](http://mathurl.com/zb8jk9e.png)<p>
 
 The hessian matrices are:<br>
+![](http://mathurl.com/jbknps5.png)<br>
+![]()<br>
+where<br>
+![](http://mathurl.com/z7qoycb.png)<br>
+![]()<p>
 
 ## Implemented dihedral potential
 ### Harmonic dihedral potential
