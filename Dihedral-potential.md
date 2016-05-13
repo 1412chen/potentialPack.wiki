@@ -36,7 +36,7 @@ The hessian matrices are:<br>
 ![](http://mathurl.com/jbknps5.png)<br>
 ![]()<br>
 where<br>
-![](http://mathurl.com/z7qoycb.png)<br>
+![](http://mathurl.com/jl6rky5.png)<br>
 ![]()<p>
 
 ## Implemented dihedral potential
