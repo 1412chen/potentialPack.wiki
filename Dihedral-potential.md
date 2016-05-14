@@ -35,18 +35,22 @@ where<br>
 
 The hessian matrices are:<br>
 ![](http://mathurl.com/jbknps5.png)<br>
-![](http://mathurl.com/zc2lrvk.png)<br>
-![]()<br>
-![](http://mathurl.com/gsss4cf.png)<br>
-![]()<br>
-![]()<br>
+![](http://mathurl.com/jjornjw.png)<br>
+![](http://mathurl.com/zm377se.png)<br>
+![](http://mathurl.com/heqlfjj.png)<br>
+![](http://mathurl.com/jjp977d.png)<br>
+![](http://mathurl.com/j555r24.png)<br>
 where<br>
 ![](http://mathurl.com/juttrq3.png)<br>
 ![]()<br>
-![](http://mathurl.com/j6ysy48.png)<br>
+![](http://mathurl.com/z4ta67p.png)<br>
+![](http://mathurl.com/zc7mlkv.png)<br>
+![](http://mathurl.com/j45v8u2.png)<br>
 ![]()<br>
 ![](http://mathurl.com/jxla6te.png)<br>
-![]()<p>
+![](http://mathurl.com/j4pugw5.png)<br>
+![](http://mathurl.com/hgtnzhb.png)<br>
+<p>
 
 ## Implemented dihedral potential
 ### Harmonic dihedral potential
