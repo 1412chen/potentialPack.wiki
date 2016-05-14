@@ -46,7 +46,8 @@ where<br>
 ![](http://mathurl.com/z4ta67p.png)<br>
 ![](http://mathurl.com/zc7mlkv.png)<br>
 ![](http://mathurl.com/j45v8u2.png)<br>
-![]()<br>
+![](http://mathurl.com/z5yoqvq.png)<br>
+![](http://mathurl.com/jns3h54.png)<br>
 ![](http://mathurl.com/jxla6te.png)<br>
 ![](http://mathurl.com/j4pugw5.png)<br>
 ![](http://mathurl.com/hgtnzhb.png)<br>
