@@ -35,9 +35,13 @@ where<br>
 
 The hessian matrices are:<br>
 ![](http://mathurl.com/jbknps5.png)<br>
+![](http://mathurl.com/zc2lrvk.png)<br>
+![]()<br>
+![](http://mathurl.com/gsss4cf.png)<br>
+![]()<br>
 ![]()<br>
 where<br>
-![](http://mathurl.com/jl6rky5.png)<br>
+![](http://mathurl.com/juttrq3.png)<br>
 ![]()<br>
 ![](http://mathurl.com/j6ysy48.png)<br>
 ![]()<br>
