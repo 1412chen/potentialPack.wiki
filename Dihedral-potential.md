@@ -46,11 +46,11 @@ The hessian matrices are:<br>
 where<br>
 <!--- cosPhi --->
 ![](http://mathurl.com/jh6yojd.png)<br>
-![]()<br>
+![](http://mathurl.com/jcjesof.png)<br>
 ![](http://mathurl.com/z2sfm68.png)<br>
 ![]()<br>
-![]()<br>
-![]()<br>
+![](http://mathurl.com/zvnwjau.png)<br>
+![](http://mathurl.com/z6fv66h.png)<br>
 <!--- cosTheta --->
 ![](http://mathurl.com/z4ta67p.png)<br>
 ![](http://mathurl.com/zc7mlkv.png)<br>
