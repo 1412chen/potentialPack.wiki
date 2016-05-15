@@ -23,14 +23,16 @@ where<br>
 ![](http://mathurl.com/gpflwk2.png)<br>
 ![](http://mathurl.com/zs5g49j.png)<br>
 ![](http://mathurl.com/hsau96v.png)<br>
+<!--- cosTheta --->
 ![](http://mathurl.com/hlht8zl.png)<br>
 ![](http://mathurl.com/hkzca3j.png)<br>
 ![](http://mathurl.com/z77yu4x.png)<br>
 ![](http://mathurl.com/jer5gzx.png)<br>
 ![](http://mathurl.com/zqwjdbc.png)<br>
 ![](http://mathurl.com/gtcbrkg.png)<br>
+<!--- cosPhi --->
 ![](http://mathurl.com/ztpxgbw.png)<br>
-![](http://mathurl.com/z7w5vgm.png)<br>
+![](http://mathurl.com/hr2m9rr.png)<br>
 ![](http://mathurl.com/zjt9l8r.png)<br>
 ![](http://mathurl.com/zb8jk9e.png)<p>
 
@@ -43,9 +45,9 @@ The hessian matrices are:<br>
 ![](http://mathurl.com/j555r24.png)<br>
 where<br>
 <!--- cosPhi --->
-![](http://mathurl.com/zd34xwt.png)<br>
+![](http://mathurl.com/jh6yojd.png)<br>
 ![]()<br>
-![](http://mathurl.com/zrgl674.png)<br>
+![](http://mathurl.com/z2sfm68.png)<br>
 ![]()<br>
 ![]()<br>
 ![]()<br>
