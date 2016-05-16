@@ -49,7 +49,7 @@ where<br>
 ![](http://mathurl.com/jcjesof.png)<br>
 ![](http://mathurl.com/z2sfm68.png)<br>
 
-![](http://mathurl.com/hm84a24.png)<br>
+![](http://mathurl.com/jjrsx42.png)<br>
 
 ![](http://mathurl.com/zvnwjau.png)<br>
 ![](http://mathurl.com/z6fv66h.png)<br>
@@ -57,11 +57,11 @@ where<br>
 ![](http://mathurl.com/z4ta67p.png)<br>
 ![](http://mathurl.com/zc7mlkv.png)<br>
 ![](http://mathurl.com/j45v8u2.png)<br>
-![](http://mathurl.com/hbu5qcu.png)<br>
+![](http://mathurl.com/znmrmvk.png)<br>
 ![](http://mathurl.com/z5yoqvq.png)<br>
 ![](http://mathurl.com/jns3h54.png)<br>
 <!--- n --->
-![](http://mathurl.com/jxla6te.png)<br>
+![](http://mathurl.com/zplqkyk.png)<br>
 ![](http://mathurl.com/j4pugw5.png)<br>
 ![](http://mathurl.com/hgtnzhb.png)<br>
 <p>
