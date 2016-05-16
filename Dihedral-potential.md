@@ -49,7 +49,7 @@ where<br>
 ![](http://mathurl.com/jcjesof.png)<br>
 ![](http://mathurl.com/z2sfm68.png)<br>
 
-![](http://mathurl.com/grsvgve.png)<br>
+![](http://mathurl.com/hm84a24.png)<br>
 
 ![](http://mathurl.com/zvnwjau.png)<br>
 ![](http://mathurl.com/z6fv66h.png)<br>
