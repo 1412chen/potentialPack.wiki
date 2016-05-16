@@ -41,8 +41,28 @@ where<br>
 ![](http://mathurl.com/hxjjpg3.png)<br>
 <p>
 
-## Angle potentials
+## Implemented Angle potentials
 ### Harmonic angle potential
 ![](http://mathurl.com/hyvacxm.png)<br>
 ![](http://mathurl.com/jbwdntu.png)<br>
-![](http://mathurl.com/gtppkjn.png)<br>
+![](http://mathurl.com/gtppkjn.png)<p>
+
+### Harmonic cosine angle potential
+![](http://mathurl.com/zo5f56q.png)<br>
+![](http://mathurl.com/jl4dv56.png)<br>
+![](http://mathurl.com/zkvvrkg.png)<p>
+
+### Cosine angle potential
+![](http://mathurl.com/zhd95ra.png)<br>
+![]()<br>
+![]()<p>
+
+### Quartic angle potential
+![](http://mathurl.com/zypkrdr.png)<br>
+![](http://mathurl.com/zyy4yjn.png)<br>
+![]()<p>
+
+### Stillinger-Weber potential (angle term)
+![]()<br>
+![]()<br>
+![]()<p>
