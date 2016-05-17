@@ -63,6 +63,13 @@ where<br>
 ![]()<p>
 
 ### Stillinger-Weber potential (angle term)
-![]()<br>
-![]()<br>
-![]()<p>
+![](http://mathurl.com/zr7qh22.png)<br>
+![](http://mathurl.com/zpt5xly.png)<br>
+![](http://mathurl.com/h38fgx8.png)<br>
+![](http://mathurl.com/z3vby7s.png)<br>
+![](http://mathurl.com/haqucem.png)<br>
+![](http://mathurl.com/j8c55uk.png)<br>
+![](http://mathurl.com/zgbap9a.png)<br>
+![](http://mathurl.com/zzvdwmt.png)<br>
+![](http://mathurl.com/jyn73jr.png)<br>
+![](http://mathurl.com/jqs4fzl.png)<p>
