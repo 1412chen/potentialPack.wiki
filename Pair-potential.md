@@ -2,7 +2,7 @@
 * [Lennard-Jones potential](#lennard-jones-potential)
 * [Buckingham potential](#buckingham-potential)
 * [Morse potential](#morse-potential)
-* [Stillinger-Weber potential)(#sillinger-weber-potential-pair-term)
+* [Stillinger-Weber potential](#sillinger-weber-potential-pair-term)
 
 ## Pair potential
 The pair potential is defined as:<br>
