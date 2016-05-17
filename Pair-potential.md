@@ -56,3 +56,8 @@ The first derivative of Morse potential is:<br>
 ![](http://mathurl.com/hg597at.png)<br>
 The second derivative of Morse potential is:<br>
 ![](http://mathurl.com/gu7jrqw.png)<p>
+
+### Stillinger-Weber potential (pair term)
+![](http://mathurl.com/jzq7gnm.png)<br>
+![](http://mathurl.com/h9g2pm8.png)<br>
+![](http://mathurl.com/ho2vt3p.png)<p>
