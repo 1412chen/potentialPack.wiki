@@ -59,8 +59,9 @@ where<br>
 
 ### Quartic angle potential
 ![](http://mathurl.com/zypkrdr.png)<br>
-![](http://mathurl.com/zyy4yjn.png)<br>
-![]()<p>
+![](http://mathurl.com/hhf43gr.png)<br>
+![]()<br>
+![](http://mathurl.com/gljgbtj.png)<p>
 
 ### Stillinger-Weber potential (angle term)
 ![](http://mathurl.com/zr7qh22.png)<br>
