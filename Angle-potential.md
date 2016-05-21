@@ -54,8 +54,8 @@ where<br>
 
 ### Cosine angle potential
 ![](http://mathurl.com/zhd95ra.png)<br>
-![]()<br>
-![]()<p>
+![](http://mathurl.com/jze7f2o.png)<br>
+![](http://mathurl.com/z563une.png)<p>
 
 ### Quartic angle potential
 ![](http://mathurl.com/zypkrdr.png)<br>
