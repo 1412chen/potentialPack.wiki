@@ -4,6 +4,7 @@
 * [Quartic angle potential](#quartic-angle-potential)
 * [Stillinger-Weber potential (angle term)](#stillinger-weber-potential-angle-term)
 * [Screened harmonic potential](#screened-harmonic-potential)
+* [Screened Vessal potential](#screened-vessal-potential)
 
 ## Angle potential definition
 Angle potential calculates the interaction relation of an angle, which was constructed by three atoms. The angle potential is defined as:<br>
@@ -52,7 +53,8 @@ where<br>
 ![](http://mathurl.com/hxjjpg3.png)<p>
 
 ## Implemented Angle potentials
-Current implemented angle potentials are reference from LAMMPS and DL-Poly3.<p>
+The implemented angle potentials are referenced from [LAMMPS](http://lammps.sandia.gov/doc/Section_commands.html#angle-style-potentials) and [DL-Poly](http://www.ccp5.ac.uk/DL_POLY_CLASSIC/MANUALS/USRMAN.pdf) manual.<p>
+
 ### Harmonic angle potential
 ![](http://mathurl.com/hyvacxm.png)<br>
 ![](http://mathurl.com/zdmbzf2.png)<br>
@@ -74,16 +76,16 @@ Current implemented angle potentials are reference from LAMMPS and DL-Poly3.<p>
 ![](http://mathurl.com/gljgbtj.png)<p>
 
 ### Stillinger-Weber potential (angle term)
-![](http://mathurl.com/zr7qh22.png)<br>
-![](http://mathurl.com/zpt5xly.png)<br>
-![](http://mathurl.com/h38fgx8.png)<br>
-![](http://mathurl.com/z3vby7s.png)<br>
-![](http://mathurl.com/haqucem.png)<br>
-![](http://mathurl.com/j8c55uk.png)<br>
-![](http://mathurl.com/zgbap9a.png)<br>
-![](http://mathurl.com/zzvdwmt.png)<br>
-![](http://mathurl.com/jyn73jr.png)<br>
-![](http://mathurl.com/jqs4fzl.png)<p>
+![](http://mathurl.com/zm9vd42.png)<br>
+![](http://mathurl.com/gl5grlp.png)<br>
+![](http://mathurl.com/zadn7k8.png)<br>
+![](http://mathurl.com/hb2g5qm.png)<br>
+![](http://mathurl.com/jxtmtma.png)<br>
+![](http://mathurl.com/z93r2v9.png)<br>
+![](http://mathurl.com/ze3v3o6.png)<br>
+![](http://mathurl.com/zw2bg4g.png)<br>
+![](http://mathurl.com/hajq8mt.png)<br>
+![](http://mathurl.com/z2h2vr2.png)<p>
 
 ### Screened harmonic potential
 ![](http://mathurl.com/zrfdw2o.png)<br>
@@ -98,3 +100,8 @@ Current implemented angle potentials are reference from LAMMPS and DL-Poly3.<p>
 ![](http://mathurl.com/hwswx2k.png)<p>
 
 ### Screened Vessal potential
+![]()<br>
+![]()<br>
+![]()<br>
+![]()<br>
+![]()<p>
