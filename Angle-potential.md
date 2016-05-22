@@ -1,14 +1,24 @@
 * [Harmonic angle potential](#harmonic-angle-potential)
+* [Harmonic cosine angle potential](#harmonic-cosine-angle-potential)
+* [Cosine angle potential](#cosine-angle-potential)
+* [Quartic angle potential](#quartic-angle-potential)
+* [Stillinger-Weber potential (angle term)](#stillinger-weber-potential-angle-term)
 
-## Angle potential
-The angle potential is defined as:<br>
+## Angle potential definition
+Angle potential calculates the interaction relation of an angle, which was constructed by three atoms. The angle potential is defined as:<br>
 ![](http://mathurl.com/hbwejfh.png)<br>
 where<br>
 ![](http://mathurl.com/hy2jzdn.png)<br>
 ![](http://mathurl.com/gp99br2.png)<br>
-![](http://mathurl.com/jenssc7.png)<p>
+![](http://mathurl.com/jenssc7.png)<br>
+totally three independent parameters at most.<p>
 
-The force acting on atom i, j ,k are:<br>
+The force (first derivative of potential) and hessian (second derivative of potential) are also provided in the angle potential. By simple call the <i>Force()</i> and <i>Hessian</i> interface directly, it will returns the (<b>f</b><sub>j</sub>, <b>f</b><sub>k</sub>) and (<b>H</b><sub>ij</sub>, <b>H</b><sub>ik</sub>, <b>H</b><sub>jk</sub>). The other force and sub-hessian matrix can be constructed by the outputs. See more in the [derivative section](#the-derivatives-of-angle-potential).<p>
+
+## The derivatives of angle potential
+The base class of the angle potential (<i>PotentialAngle</i>) provides an exact derivative interface and a finite difference version interface. For the given implemented angle potentials, all have already implemented the exact derivative relations. If user needs to implement user defined angle potential, complete the <i>ObjectiveFunction()</i> interface at least, the derivative relations will use the finite difference version interface automatically. <p>
+
+The force acting on atom <i>i, j ,k</i> are:<br>
 ![](http://mathurl.com/gn7djyk.png)<br>
 ![](http://mathurl.com/z325mvz.png)<br>
 ![](http://mathurl.com/hludbof.png)<br>
@@ -17,11 +27,11 @@ where<br>
 ![](http://mathurl.com/zaycddw.png)<br>
 ![](http://mathurl.com/gtvs27z.png)<br>
 ![](http://mathurl.com/gl7cmnu.png)<br>
-finally,<br>
+Integrate the above formulas together, we finally have:<br>
 ![](http://mathurl.com/gvlnded.png)<br>
-![](http://mathurl.com/hq7smo7.png)<p>
+![](http://mathurl.com/hq7smo7.png)<br>
 
-The hessian matrices are:<br>
+The sub-hessian matrices are:<br>
 ![](http://mathurl.com/jetsrlp.png)<br>
 ![](http://mathurl.com/hdf6ttm.png)<br>
 ![](http://mathurl.com/ht9hu2r.png)<br>
@@ -38,14 +48,13 @@ where<br>
 ![](http://mathurl.com/z2qtcvd.png)<br>
 ![](http://mathurl.com/j5b7x2n.png)<br>
 ![](http://mathurl.com/z6ugjkm.png)<br>
-![](http://mathurl.com/hxjjpg3.png)<br>
-<p>
+![](http://mathurl.com/hxjjpg3.png)<p>
 
 ## Implemented Angle potentials
 ### Harmonic angle potential
 ![](http://mathurl.com/hyvacxm.png)<br>
-![](http://mathurl.com/jbwdntu.png)<br>
-![](http://mathurl.com/gtppkjn.png)<p>
+![](http://mathurl.com/zdmbzf2.png)<br>
+![](http://mathurl.com/jdqmypp.png)<p>
 
 ### Harmonic cosine angle potential
 ![](http://mathurl.com/zo5f56q.png)<br>
@@ -60,7 +69,6 @@ where<br>
 ### Quartic angle potential
 ![](http://mathurl.com/zypkrdr.png)<br>
 ![](http://mathurl.com/hhf43gr.png)<br>
-![]()<br>
 ![](http://mathurl.com/gljgbtj.png)<p>
 
 ### Stillinger-Weber potential (angle term)
