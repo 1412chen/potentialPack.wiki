@@ -90,11 +90,11 @@ Current implemented angle potentials are reference from LAMMPS and DL-Poly3.<p>
 ![](http://mathurl.com/jgvdumw.png)<br>
 ![](http://mathurl.com/jy8kf8s.png)<br>
 ![](http://mathurl.com/haposrw.png)<br>
-![]()<br>
-![]()<br>
-![]()<br>
-![]()<br>
-![]()<br>
-![]()<p>
+![](http://mathurl.com/gtjx7ee.png)<br>
+![](http://mathurl.com/hj7nxje.png)<br>
+![](http://mathurl.com/z8efe4q.png)<br>
+![](http://mathurl.com/hhvy5l7.png)<br>
+![](http://mathurl.com/jv3c2o8.png)<br>
+![](http://mathurl.com/hwswx2k.png)<p>
 
 ### Screened Vessal potential
