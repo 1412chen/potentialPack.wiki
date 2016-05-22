@@ -3,6 +3,7 @@
 * [Cosine angle potential](#cosine-angle-potential)
 * [Quartic angle potential](#quartic-angle-potential)
 * [Stillinger-Weber potential (angle term)](#stillinger-weber-potential-angle-term)
+* [Screened harmonic potential](#screened-harmonic-potential)
 
 ## Angle potential definition
 Angle potential calculates the interaction relation of an angle, which was constructed by three atoms. The angle potential is defined as:<br>
@@ -51,6 +52,7 @@ where<br>
 ![](http://mathurl.com/hxjjpg3.png)<p>
 
 ## Implemented Angle potentials
+Current implemented angle potentials are reference from LAMMPS and DL-Poly3.<p>
 ### Harmonic angle potential
 ![](http://mathurl.com/hyvacxm.png)<br>
 ![](http://mathurl.com/zdmbzf2.png)<br>
@@ -82,3 +84,17 @@ where<br>
 ![](http://mathurl.com/zzvdwmt.png)<br>
 ![](http://mathurl.com/jyn73jr.png)<br>
 ![](http://mathurl.com/jqs4fzl.png)<p>
+
+### Screened harmonic potential
+![](http://mathurl.com/zrfdw2o.png)<br>
+![](http://mathurl.com/jgvdumw.png)<br>
+![](http://mathurl.com/jy8kf8s.png)<br>
+![](http://mathurl.com/haposrw.png)<br>
+![]()<br>
+![]()<br>
+![]()<br>
+![]()<br>
+![]()<br>
+![]()<p>
+
+### Screened Vessal potential
