@@ -15,10 +15,10 @@ where<br>
 ![](http://mathurl.com/jenssc7.png)<br>
 totally three independent parameters at most.<p>
 
-The force (first derivative of potential) and hessian (second derivative of potential) are also provided in the angle potential. By simple call the <i>Force()</i> and <i>Hessian</i> interface directly, it will returns the (<b>f</b><sub>j</sub>, <b>f</b><sub>k</sub>) and (<b>H</b><sub>ij</sub>, <b>H</b><sub>ik</sub>, <b>H</b><sub>jk</sub>). The other force and sub-hessian matrix can be constructed by the outputs. See more in the [derivative section](#the-derivatives-of-angle-potential).<p>
+The force (first derivative of potential) and hessian (second derivative of potential) are also provided in the angle potential. By simple call the <i>Force()</i> and <i>Hessian</i> interfaces directly, they will return the (<b>f</b><sub>j</sub>, <b>f</b><sub>k</sub>) and (<b>H</b><sub>ij</sub>, <b>H</b><sub>ik</sub>, <b>H</b><sub>jk</sub>). The other force (<b>f</b><sub>i</sub>) and sub-hessian matrixes (<b>H</b><sub>ii</sub>, <b>H</b><sub>ji</sub>, <b>H</b><sub>jj</sub>, <b>H</b><sub>ki</sub>, <b>H</b><sub>kj</sub> and <b>H</b></sub>kk</sub>) can be constructed by the outputs. See more in the [derivative section](#the-derivatives-of-angle-potential).<p>
 
 ## The derivatives of angle potential
-The base class of the angle potential (<i>PotentialAngle</i>) provides an exact derivative interface and a finite difference version interface. For the given implemented angle potentials, all have already implemented the exact derivative relations. If user needs to implement user defined angle potential, complete the <i>ObjectiveFunction()</i> interface at least, the derivative relations will use the finite difference version interface automatically. <p>
+The base class of the angle potential (<i>PotentialAngle</i>) provides an exact derivative interface and a finite difference version interface. For the given implemented angle potentials, all of them have implemented the exact derivative relations and well tested (test_angle.cpp). If user needs to implement user defined angle potential, complete the <i>ObjectiveFunction()</i> interface at least, the derivative relations will use the finite difference version interface automatically. <p>
 
 The force acting on atom <i>i, j ,k</i> are:<br>
 ![](http://mathurl.com/gn7djyk.png)<br>
