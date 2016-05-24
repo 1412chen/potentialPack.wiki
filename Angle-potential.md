@@ -1,10 +1,10 @@
 * [Harmonic angle potential](#harmonic-angle-potential)
 * [Harmonic cosine angle potential](#harmonic-cosine-angle-potential)
 * [Cosine angle potential](#cosine-angle-potential)
-* [Quartic angle potential](#quartic-angle-potential)
+* [Quartic potential](#quartic-potential)
 * [Stillinger-Weber potential (angle term)](#stillinger-weber-potential-angle-term)
 * [Screened harmonic potential](#screened-harmonic-potential)
-* [Screened Vessal potential](#screened-vessal-potential)
+* [Compass potential](#compass-potential)
 
 ## Angle potential definition
 Angle potential calculates the interaction relation of an angle, which was constructed by three atoms. The angle potential is defined as:<br>
@@ -70,7 +70,7 @@ The implemented angle potentials are referenced from [LAMMPS](http://lammps.sand
 ![](http://mathurl.com/jze7f2o.png)<br>
 ![](http://mathurl.com/z563une.png)<p>
 
-### Quartic angle potential
+### Quartic potential
 ![](http://mathurl.com/zypkrdr.png)<br>
 ![](http://mathurl.com/hhf43gr.png)<br>
 ![](http://mathurl.com/gljgbtj.png)<p>
@@ -99,9 +99,12 @@ The implemented angle potentials are referenced from [LAMMPS](http://lammps.sand
 ![](http://mathurl.com/jv3c2o8.png)<br>
 ![](http://mathurl.com/hwswx2k.png)<p>
 
-### Screened Vessal potential
-![]()<br>
-![]()<br>
-![]()<br>
-![]()<br>
-![]()<p>
+### Compass potential
+![](http://mathurl.com/h87gxlu.png)<br>
+![](http://mathurl.com/zvgt8xt.png)<br>
+![](http://mathurl.com/zndl4kw.png)<br>
+![](http://mathurl.com/zno896b.png)<br>
+![](http://mathurl.com/jxh2vl9.png)<br>
+![](http://mathurl.com/zp4vurs.png)<br>
+![](http://mathurl.com/zpa9x4y.png)<br>
+![](http://mathurl.com/zo4ud73.png)<p>
