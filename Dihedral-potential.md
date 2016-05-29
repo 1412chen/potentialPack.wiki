@@ -1,4 +1,6 @@
+* [Cosine dihedral potential](#cosine-dihedral-potential)
 * [Harmonic dihedral potential](#harmonic-dihedral-potential)
+* [Harmonic cosine dihedral potential](#harmonic-cosine-dihedral-potential)
 
 ## Dihedral potential
 The dihedral potential is defined as:<br>
@@ -67,10 +69,20 @@ where<br>
 <p>
 
 ## Implemented dihedral potential
-### Harmonic dihedral potential
-The harmonic dihedral potential is defined as:<br>
+### Cosine dihedral potential
+The cosine dihedral potential is defined as:<br>
 ![](http://mathurl.com/j8a7797.png)<br>
-The first derivative of harmonic dihedral potential is:<br>
+The first derivative of cosine dihedral potential is:<br>
 ![](http://mathurl.com/hceh5mc.png)<br>
-The second derivative of harmonic dihedral potential is:<br>
+The second derivative of cosine dihedral potential is:<br>
 ![](http://mathurl.com/zra3w9x.png)<p>
+
+### Harmonic dihedral potential
+![](http://mathurl.com/gof25x5.png)<br>
+![](http://mathurl.com/hjw3ru3.png)<br>
+![](http://mathurl.com/jbdc8zz.png)<p>
+
+### Harmonic cosine dihedral potential
+![](http://mathurl.com/gno4h2d.png)<br>
+![](http://mathurl.com/z55ps7b.png)<br>
+![](http://mathurl.com/h5d6lkh.png)<p>
